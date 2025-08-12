@@ -11,13 +11,13 @@ namespace HiringSonda.Test.Api_Layer
     public class UserControllerTests
     {
         private readonly Mock<ILogger<UserController>> _mockLogger;
-        private readonly Mock<IPersonService> _service;
+        private readonly Mock<IUserService> _service;
         private readonly UserController _controller;
 
         public UserControllerTests()
         {
             _mockLogger = new Mock<ILogger<UserController>>();
-            _service = new Mock<IPersonService>();
+            _service = new Mock<IUserService>();
             _controller = new UserController(_mockLogger.Object, _service.Object);            
         }
 

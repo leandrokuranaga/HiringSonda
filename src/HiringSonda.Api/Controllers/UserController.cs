@@ -1,50 +1,76 @@
 ﻿using HiringSonda.Application.Person.Services;
-using HiringSonda.Domain;
+using HiringSonda.Domain.Common;
 using HiringSonda.Domain.UserAggregate;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.Extensions.Logging;
-using System;
 using System.Diagnostics;
 using System.Threading.Tasks;
 
 namespace HiringSonda.Controllers
 {
+    /// <summary>
+    /// Product controller destinated for managing products.
+    /// </summary>
+    [ApiVersion("1.0")]
+    [Route("api/v{version:apiVersion}/[controller]")]
+    [ApiController]
     public class UserController(
         ILogger<UserController> logger,
-        IPersonService personService
+        IUserService personService
             ) : Controller
     {
-        private readonly ILogger<UserController> _logger = logger;
-        private readonly IPersonService _personService = personService;
-
-        [HttpGet("all-customers")]
+        /// <summary>
+        /// Gets all products.
+        /// </summary>
+        /// <param name="id">The ID of the promotion to be updated (must be greater than 0).</param>
+        /// <param name="request">The updated promotion data.</param>
+        /// <returns>A list of products paginated</returns>
+        [HttpGet]
         public async Task<ActionResult> Index()
         {
-            var allUsers = await _personService.GetAllUsers();
+            var allUsers = await personService.GetAllUsers();
             return View("~/Views/User/Index.cshtml", allUsers);
         }
 
+        /// <summary>
+        /// Gets all products.
+        /// </summary>
+        /// <param name="id">The ID of the promotion to be updated (must be greater than 0).</param>
+        /// <param name="request">The updated promotion data.</param>
+        /// <returns>A list of products paginated</returns>
         [HttpGet("page")]
         public IActionResult Register()
         {
             return View();
         }
 
+        /// <summary>
+        /// Gets all products.
+        /// </summary>
+        /// <param name="id">The ID of the promotion to be updated (must be greater than 0).</param>
+        /// <param name="request">The updated promotion data.</param>
+        /// <returns>A list of products paginated</returns>
         [HttpPost("register")]
-        public async Task<ActionResult> Register(UserDomain user)
+        public async Task<ActionResult> Register(User user)
         {
-            await _personService.RegisterAddress(user);
+            await personService.RegisterAddress(user);
             return View("~/Views/Home/Index.cshtml");            
         }
 
-        [HttpGet("details")]
+        /// <summary>
+        /// Gets all products.
+        /// </summary>
+        /// <param name="id">The ID of the promotion to be updated (must be greater than 0).</param>
+        /// <param name="request">The updated promotion data.</param>
+        /// <returns>A list of products paginated</returns>
+        [HttpGet("{id:int:min(1)}")]
         public async Task<ActionResult> Details(int id)
         {
-            var user = await _personService.GetAddressById(id);
+            var user = await personService.GetAddressById(id);
 
             if (user == null)
             {
-                _logger.LogError($"User with id: {id}, not found.");
+                logger.LogError($"User with id: {id}, not found.");
                 return NotFound();
             }
 

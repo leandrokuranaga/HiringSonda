@@ -3,8 +3,8 @@ using System.Threading.Tasks;
 
 namespace HiringSonda.Domain.UserAggregate
 {
-    public interface IUserRepository : IBaseRepository<UserDomain>
+    public interface IUserRepository : IBaseRepository<User>
     {
-        Task<UserDomain> GetAddressById(int id);
+        Task<User> GetAddressById(int id);
     }
 }

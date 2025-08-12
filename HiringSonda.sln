@@ -9,7 +9,7 @@ Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "HiringSonda.Domain", "src\H
 EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "HiringSonda.Infra.Data", "src\HiringSonda.Infra.Data\HiringSonda.Infra.Data.csproj", "{2BECC2B5-7B69-433F-BEBE-A335F35A7197}"
 EndProject
-Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "HiringSonda.Tests", "src\HiringSonda.Tests\HiringSonda.Tests.csproj", "{7361D716-FDE3-4D45-9748-80B3052A3779}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "HiringSonda.Unit.Tests", "src\HiringSonda.Tests\HiringSonda.Unit.Tests.csproj", "{7361D716-FDE3-4D45-9748-80B3052A3779}"
 EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "HiringSonda.Application", "src\HiringSonda.Application\HiringSonda.Application.csproj", "{631D1AE3-6668-4B4C-A997-EE92C43FE987}"
 EndProject
@@ -26,6 +26,8 @@ EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Tests", "Tests", "{B31784B1-9127-4CF7-A149-D5AC6606766F}"
 EndProject
 Project("{E53339B2-1760-4266-BCC7-CA923CBCF16C}") = "docker-compose", "docker-compose.dcproj", "{363EACA8-A941-4EB7-9669-70F0576E9CD8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HiringSonda.Integration.Tests", "src\HiringSonda.Integration.Tests\HiringSonda.Integration.Tests.csproj", "{94C65896-A1B9-4DDE-BD31-6A97FA482BDB}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -61,6 +63,10 @@ Global
 		{363EACA8-A941-4EB7-9669-70F0576E9CD8}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{363EACA8-A941-4EB7-9669-70F0576E9CD8}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{363EACA8-A941-4EB7-9669-70F0576E9CD8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{94C65896-A1B9-4DDE-BD31-6A97FA482BDB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{94C65896-A1B9-4DDE-BD31-6A97FA482BDB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{94C65896-A1B9-4DDE-BD31-6A97FA482BDB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{94C65896-A1B9-4DDE-BD31-6A97FA482BDB}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
@@ -72,6 +78,7 @@ Global
 		{7361D716-FDE3-4D45-9748-80B3052A3779} = {B31784B1-9127-4CF7-A149-D5AC6606766F}
 		{631D1AE3-6668-4B4C-A997-EE92C43FE987} = {4FEF302C-22CE-438B-A07D-E557A2226452}
 		{12DBEEED-A5E5-4353-9013-E95268BB0191} = {92D746F8-DB67-4CD2-8DE4-BEAB4D54058F}
+		{94C65896-A1B9-4DDE-BD31-6A97FA482BDB} = {B31784B1-9127-4CF7-A149-D5AC6606766F}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {B0853F1D-2712-4B95-91F9-10BCAD114764}

@@ -3,10 +3,10 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Linq.Expressions;
 using System.Threading.Tasks;
-using HiringSonda.Infra.Data;
 using Microsoft.EntityFrameworkCore;
 
-namespace HiringSonda.Infra.Repository
+
+namespace HiringSonda.Infra.Data.Repository.Base
 {
     public abstract class BaseRepository<TContext, TEntity> : IBaseRepository<TContext, TEntity> where TContext : DbContext where TEntity : class
     {

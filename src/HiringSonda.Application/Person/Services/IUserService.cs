@@ -3,12 +3,12 @@ using HiringSonda.Domain.UserAggregate;
 
 namespace HiringSonda.Application.Person.Services
 {
-    public interface IPersonService
+    public interface IUserService
     {
         public Task<IEnumerable<UserResponse>> GetAllUsers();
-        public Task<UserDomain> GetUser(int id);
-        public Task RegisterAddress(UserDomain user);
-        public Task<UserDomain> GetAddressById(int id);
+        public Task<User> GetUser(int id);
+        public Task RegisterAddress(User user);
+        public Task<User> GetAddressById(int id);
 
     }
 }

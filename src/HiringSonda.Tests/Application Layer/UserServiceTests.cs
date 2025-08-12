@@ -1,6 +1,6 @@
 ﻿namespace HiringSonda.Tests.Application_Layer
 {
-    public class PersonServiceTests
+    public class UserServiceTests
     {
     }
 }

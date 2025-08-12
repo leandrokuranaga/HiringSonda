@@ -7,7 +7,7 @@ namespace HiringSonda.Application.Person.Models.Response
         public int Id { get; set; }
         public string FullName { get; set; }
 
-        public static explicit operator UserResponse(UserDomain user)
+        public static explicit operator UserResponse(User user)
         {
             return new UserResponse
             {

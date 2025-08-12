@@ -1,6 +1,6 @@
 using System;
 
-namespace HiringSonda.Domain
+namespace HiringSonda.Domain.Common
 {
     public class ErrorViewModel
     {
